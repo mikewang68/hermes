@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+
+# Config (secrets)
+feishu_token.json
+.env
+.env.*
+config.json
+
+# Data (never commit)
+/program/shared/
+/tmp/
+
+# Local scripts
+auto_commit.sh
+push_via_api.py
+
+# Misc
+.vscode/
+.idea/
+*.swp
+*.swo
